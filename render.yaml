@@ -37,8 +37,9 @@ services:
       # are operator-supplied secrets; using one provider here keeps the
       # one-click contract deterministic instead of incorrectly requiring a
       # key for every supported cloud provider.
-      - key: OPENAI_API_KEY
-        sync: false
+      - key: GOOGLE_API_KEY
+  sync: false
+
 
       # The free service filesystem is ephemeral. OpenJarvis state under this
       # directory is lost on every restart, spin-down, or deploy. See
