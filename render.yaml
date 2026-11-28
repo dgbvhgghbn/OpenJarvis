@@ -38,7 +38,9 @@ services:
       # one-click contract deterministic instead of incorrectly requiring a
       # key for every supported cloud provider.
       - key: GOOGLE_API_KEY
-  sync: false
+        sync: false
+      
+  
 
 
       # The free service filesystem is ephemeral. OpenJarvis state under this
